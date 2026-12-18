@@ -1,0 +1,6 @@
+# YOLOv5 itself is fetched by torch.hub on the first run,
+# which installs any of its own requirements that are missing.
+torch>=1.8
+torchvision>=0.9
+opencv-python>=4.5
+requests>=2.25
